@@ -886,6 +886,11 @@
     <protected-broadcast android:name="android.os.action.USER_ADMIN_STATUS_CHANGED" />
     <protected-broadcast android:name="android.display.action.SCREEN_BRIGHTNESS_USER_CHANGE_ACTION" />
 
+    <!-- LineageOS additions -->
+
+    <!-- Used for long press power torch feature - automatic turn off on timeout -->
+    <protected-broadcast android:name="com.android.server.policy.PhoneWindowManager.ACTION_TORCH_OFF" />
+
     <!-- ====================================================================== -->
     <!--                          RUNTIME PERMISSIONS                           -->
     <!-- ====================================================================== -->
