@@ -161,6 +161,8 @@ import com.android.systemui.util.settings.GlobalSettings;
 import com.android.systemui.util.settings.SecureSettings;
 import com.android.systemui.window.domain.interactor.WindowRootViewBlurInteractor;
 
+import lineageos.providers.LineageSettings;
+
 import dagger.Lazy;
 import dagger.assisted.Assisted;
 import dagger.assisted.AssistedFactory;
@@ -1255,7 +1257,9 @@ public class GlobalActionsDialogLite implements DialogInterface.OnDismissListene
 
         @Override
         public boolean showDuringKeyguard() {
-            return true;
+            return LineageSettings.Secure.getIntForUser(mContext.getContentResolver(),
+                    LineageSettings.Secure.USER_SWITCHER_HIDDEN_WHEN_LOCKED,
+                    /* defaultValue */ 0, mUserTracker.getUserId()) == 0;
         }
 
         @Override
