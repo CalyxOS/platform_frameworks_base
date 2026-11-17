@@ -600,6 +600,22 @@ public class PhoneStatusBarPolicy
         });
     }
 
+    private void hideFirewallIcon() {
+        if (mFirewallVisible) {
+            mIconController.setIconVisibility(mSlotFirewall, false);
+            mFirewallVisible = false;
+        }
+    }
+
+    private void updateFirewallIcon(int uid, boolean blocked) {
+        final boolean show_icon = blocked && requestsInternet(uid) && !isLauncher(uid);
+        if (DEBUG)  {
+            Log.d(TAG, "firewall updateFirewallIcon uid=" + uid + " blocked=" + blocked
+            + " show=" + show);
+        }
+        mMainExecutor.execute(() -> setFirewallIconVisible(show_icon));
+    }
+
     private void registerBlockedStatusChangedCallbackForLastResumedActivityUid() {
         mUiBgExecutor.execute(() -> {
             try {
@@ -610,6 +626,13 @@ public class PhoneStatusBarPolicy
                         mConnectivityManager.unregisterNetworkCallback(mNetworkCallback);
                     } catch (IllegalArgumentException e) {
                         // Ignore
+                    }
+                    if (uid != Process.INVALID_UID && mConnectivityManager.getActiveNetwork() == null){
+                        // Use Firewall rules using Denylist (if offline)
+                        updateFirewallIcon(uid, mNetworkPolicyManager.isUidNetworkingBlocked(uid, true));
+                    } else {
+                        //erase previous app icon and only update it if new app blocked (if online)
+                        mMainExecutor.execute(() -> hideFirewallIcon());
                     }
                     mConnectivityManager.registerDefaultNetworkCallbackForUid(uid, mNetworkCallback,
                             mHandler);
@@ -622,6 +645,14 @@ public class PhoneStatusBarPolicy
 
     private final ConnectivityManager.NetworkCallback mNetworkCallback =
             new ConnectivityManager.NetworkCallback() {
+                @Override
+                public void onLost(@NonNull Network network) {
+                    mUiBgExecutor.execute(() -> {
+                        int uid = mLastResumedActivityUid;
+                        if (uid == Process.INVALID_UID) return;
+                        updateFirewallIcon(uid, mNetworkPolicyManager.isUidNetworkingBlocked(uid, true));
+                    });
+                }
 
                 @Override
                 public void onBlockedStatusChanged(@NonNull Network network, int blocked) {
