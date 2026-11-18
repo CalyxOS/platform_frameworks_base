@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "72d597b5_05e01433",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000235
+      },
+      "writtenOn": "2026-11-18T21:23:28Z",
+      "side": 1,
+      "message": "lg2m, just some leftover whitespace",
+      "revId": "ff7a916ae97a5bb6447160f85c37aae9bd02827e",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "48fccc28_0ab062f8",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 626,
+      "author": {
+        "id": 1000235
+      },
+      "writtenOn": "2026-11-18T21:23:28Z",
+      "side": 1,
+      "message": "```suggestion\n                if (requestsInternet)\n```",
+      "revId": "ff7a916ae97a5bb6447160f85c37aae9bd02827e",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "30e5a551_3a8bfb65",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 630,
+      "author": {
+        "id": 1000235
+      },
+      "writtenOn": "2026-11-18T21:23:28Z",
+      "side": 1,
+      "message": "```suggestion\n\n        if (!requestsInternet)\n```",
+      "revId": "ff7a916ae97a5bb6447160f85c37aae9bd02827e",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5c33f86c_1fb8e607",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 640,
+      "author": {
+        "id": 1000235
+      },
+      "writtenOn": "2026-11-18T21:23:28Z",
+      "side": 1,
+      "message": "```suggestion\n            if (uid \u003d\u003d homeActivity.activityInfo.applicationInfo.uid)\n```",
+      "revId": "ff7a916ae97a5bb6447160f85c37aae9bd02827e",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
