@@ -1,0 +1,123 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6590cc30_73e2b253",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000235
+      },
+      "writtenOn": "2026-11-18T02:44:42Z",
+      "side": 1,
+      "message": "A few formatting and simplification nitpicks. After seeing that requestInternet is isLauncher are only used in updateFirewallIcon, I suggest combining the 2 functions and naming the function canShowFirewallIcon(int uid) or something along those lines\n - Returning false early is internet permission isn\u0027t available\n - Return logic would need to be inverted for the isLauncher section of code",
+      "revId": "05d8cf3b3f932fadb5bb086df4013c1299994aba",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fe049c2e_4c1ab39a",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 606,
+      "author": {
+        "id": 1000235
+      },
+      "writtenOn": "2026-11-18T02:44:42Z",
+      "side": 1,
+      "message": "4 character spacing for all of this function",
+      "revId": "05d8cf3b3f932fadb5bb086df4013c1299994aba",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0bcab2d2_0104eb08",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 609,
+      "author": {
+        "id": 1000235
+      },
+      "writtenOn": "2026-11-18T02:44:42Z",
+      "side": 1,
+      "message": "```suggestion\n    if (packages \u003d\u003d null)\n        return false;\n```",
+      "revId": "05d8cf3b3f932fadb5bb086df4013c1299994aba",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "305bab8c_95f3e14b",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 615,
+      "author": {
+        "id": 1000235
+      },
+      "writtenOn": "2026-11-18T02:44:42Z",
+      "side": 1,
+      "message": "```suggestion\n                    if (Manifest.permission.INTERNET.equals(permission))\n                        return true;\n```",
+      "revId": "05d8cf3b3f932fadb5bb086df4013c1299994aba",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "622deab8_4f1d2882",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 625,
+      "author": {
+        "id": 1000235
+      },
+      "writtenOn": "2026-11-18T02:44:42Z",
+      "side": 1,
+      "message": "4 character spacing for all of this function",
+      "revId": "05d8cf3b3f932fadb5bb086df4013c1299994aba",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4cb0e974_0598f223",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 639,
+      "author": {
+        "id": 1000235
+      },
+      "writtenOn": "2026-11-18T02:44:42Z",
+      "side": 1,
+      "message": "should be remove if the suggestion below is applied",
+      "revId": "05d8cf3b3f932fadb5bb086df4013c1299994aba",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9888f5a1_1f5c48f6",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 678,
+      "author": {
+        "id": 1000235
+      },
+      "writtenOn": "2026-11-18T02:44:42Z",
+      "side": 1,
+      "message": "```suggestion\n                        mMainExecutor.execute(() -\u003e showFirewallIcon(false));\n```",
+      "revId": "05d8cf3b3f932fadb5bb086df4013c1299994aba",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
