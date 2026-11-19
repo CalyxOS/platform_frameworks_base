@@ -35,6 +35,24 @@
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "238bb88f_b8e10ae5",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 626,
+      "author": {
+        "id": 1000235
+      },
+      "writtenOn": "2026-11-19T16:21:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "48fccc28_0ab062f8",
+      "revId": "ff7a916ae97a5bb6447160f85c37aae9bd02827e",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "30e5a551_3a8bfb65",
@@ -52,6 +70,24 @@
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "01908b57_31b72ce6",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 630,
+      "author": {
+        "id": 1000235
+      },
+      "writtenOn": "2026-11-19T16:21:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "30e5a551_3a8bfb65",
+      "revId": "ff7a916ae97a5bb6447160f85c37aae9bd02827e",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5c33f86c_1fb8e607",
@@ -65,6 +101,24 @@
       "writtenOn": "2026-11-18T21:23:28Z",
       "side": 1,
       "message": "```suggestion\n            if (uid \u003d\u003d homeActivity.activityInfo.applicationInfo.uid)\n```",
+      "revId": "ff7a916ae97a5bb6447160f85c37aae9bd02827e",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6f6d3537_7323097a",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 640,
+      "author": {
+        "id": 1000235
+      },
+      "writtenOn": "2026-11-19T16:21:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5c33f86c_1fb8e607",
       "revId": "ff7a916ae97a5bb6447160f85c37aae9bd02827e",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
