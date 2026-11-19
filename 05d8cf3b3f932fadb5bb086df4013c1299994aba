@@ -53,6 +53,24 @@
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a143f60a_d304f828",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 606,
+      "author": {
+        "id": 1000260
+      },
+      "writtenOn": "2026-11-19T18:53:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fe049c2e_4c1ab39a",
+      "revId": "05d8cf3b3f932fadb5bb086df4013c1299994aba",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0bcab2d2_0104eb08",
@@ -81,6 +99,24 @@
         "id": 1000235
       },
       "writtenOn": "2026-11-19T16:21:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0bcab2d2_0104eb08",
+      "revId": "05d8cf3b3f932fadb5bb086df4013c1299994aba",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ba1bcd22_9729392f",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 609,
+      "author": {
+        "id": 1000260
+      },
+      "writtenOn": "2026-11-19T18:53:39Z",
       "side": 1,
       "message": "Done",
       "parentUuid": "0bcab2d2_0104eb08",
@@ -123,6 +159,24 @@
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d6bb345b_4640278d",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 615,
+      "author": {
+        "id": 1000260
+      },
+      "writtenOn": "2026-11-19T18:53:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "305bab8c_95f3e14b",
+      "revId": "05d8cf3b3f932fadb5bb086df4013c1299994aba",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "622deab8_4f1d2882",
@@ -151,6 +205,24 @@
         "id": 1000235
       },
       "writtenOn": "2026-11-19T16:21:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "622deab8_4f1d2882",
+      "revId": "05d8cf3b3f932fadb5bb086df4013c1299994aba",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4c513a7f_3cbfbc06",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 625,
+      "author": {
+        "id": 1000260
+      },
+      "writtenOn": "2026-11-19T18:53:39Z",
       "side": 1,
       "message": "Done",
       "parentUuid": "622deab8_4f1d2882",
@@ -193,6 +265,24 @@
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "34814403_ff389c23",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 639,
+      "author": {
+        "id": 1000260
+      },
+      "writtenOn": "2026-11-19T18:53:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4cb0e974_0598f223",
+      "revId": "05d8cf3b3f932fadb5bb086df4013c1299994aba",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9888f5a1_1f5c48f6",
@@ -221,6 +311,24 @@
         "id": 1000235
       },
       "writtenOn": "2026-11-19T16:21:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9888f5a1_1f5c48f6",
+      "revId": "05d8cf3b3f932fadb5bb086df4013c1299994aba",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5de45e63_d7b53e8f",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 678,
+      "author": {
+        "id": 1000260
+      },
+      "writtenOn": "2026-11-19T18:53:39Z",
       "side": 1,
       "message": "Done",
       "parentUuid": "9888f5a1_1f5c48f6",
