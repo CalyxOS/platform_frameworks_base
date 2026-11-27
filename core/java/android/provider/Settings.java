@@ -14066,6 +14066,12 @@ public final class Settings {
         public static final String MIC_OFF_TIMEOUT = "mic_off_timeout";
 
         /**
+         * The amount of time in milliseconds before location is turned off if not in use
+         * @hide
+         */
+        public static final String LOCATION_OFF_TIMEOUT = "location_off_timeout";
+
+        /**
          * Toggle for whether to redact OTP notification while connected to wifi. Defaults to
          * false/0.
          * @hide

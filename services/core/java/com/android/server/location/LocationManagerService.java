@@ -261,6 +261,7 @@ public class LocationManagerService extends ILocationManager.Stub implements
     private final LocalService mLocalService;
 
     private final GeofenceManager mGeofenceManager;
+    private final LocationOffTimeoutHelper mLocationOffTimeoutHelper;
     private volatile @Nullable GnssManagerService mGnssManagerService = null;
     private ProxyGeocodeProvider mGeocodeProvider;
 
@@ -297,6 +298,7 @@ public class LocationManagerService extends ILocationManager.Stub implements
         LocalServices.addService(LocationManagerInternal.class, mLocalService);
 
         mGeofenceManager = new GeofenceManager(mContext, injector);
+        mLocationOffTimeoutHelper = new LocationOffTimeoutHelper(mContext, injector);
 
         mInjector.getLocationSettings().registerLocationUserSettingsListener(
                 this::onLocationUserSettingsChanged);
@@ -401,6 +403,9 @@ public class LocationManagerService extends ILocationManager.Stub implements
                 }
                 manager.setRealProvider(realProvider);
             }
+            if (manager != mPassiveManager) {
+                mLocationOffTimeoutHelper.addProviderManager(manager);
+            }
             mProviderManagers.add(manager);
         }
     }
@@ -422,6 +427,7 @@ public class LocationManagerService extends ILocationManager.Stub implements
         synchronized (mProviderManagers) {
             boolean removed = mProviderManagers.remove(manager);
             Preconditions.checkArgument(removed);
+            mLocationOffTimeoutHelper.removeProviderManager(manager);
             manager.setMockProvider(null);
             manager.setRealProvider(null);
             manager.stopManager();
@@ -429,6 +435,8 @@ public class LocationManagerService extends ILocationManager.Stub implements
     }
 
     void onSystemReady() {
+        mLocationOffTimeoutHelper.onSystemReady();
+
         if (Build.IS_DEBUGGABLE) {
             // on debug builds, watch for location noteOps while location is off. there are some
             // scenarios (emergency location) where this is expected, but generally this should
