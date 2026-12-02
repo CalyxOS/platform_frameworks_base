@@ -35,6 +35,24 @@
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0afa8911_ab685b79",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 673,
+      "author": {
+        "id": 1000260
+      },
+      "writtenOn": "2026-12-02T18:49:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8bb13152_3fab8101",
+      "revId": "f6d7584225cad69d78aa69ad3c625b43b19dfe29",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9c6b2adc_b49135f2",
@@ -48,6 +66,24 @@
       "writtenOn": "2026-12-02T16:48:13Z",
       "side": 1,
       "message": "Wrap to 100 chars",
+      "revId": "f6d7584225cad69d78aa69ad3c625b43b19dfe29",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f2111406_69b2c238",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 675,
+      "author": {
+        "id": 1000260
+      },
+      "writtenOn": "2026-12-02T18:49:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9c6b2adc_b49135f2",
       "revId": "f6d7584225cad69d78aa69ad3c625b43b19dfe29",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     },
@@ -69,6 +105,24 @@
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "99497ed1_96d67594",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 677,
+      "author": {
+        "id": 1000260
+      },
+      "writtenOn": "2026-12-02T18:49:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a2280dfc_dc6e8fe7",
+      "revId": "f6d7584225cad69d78aa69ad3c625b43b19dfe29",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6f35ce88_3ba1f8e5",
@@ -86,6 +140,24 @@
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6c781df5_9c0d0545",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 696,
+      "author": {
+        "id": 1000260
+      },
+      "writtenOn": "2026-12-02T18:49:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6f35ce88_3ba1f8e5",
+      "revId": "f6d7584225cad69d78aa69ad3c625b43b19dfe29",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4bc15424_108ebdca",
@@ -99,6 +171,24 @@
       "writtenOn": "2026-12-02T16:48:13Z",
       "side": 1,
       "message": "Wrap to 100 chars",
+      "revId": "f6d7584225cad69d78aa69ad3c625b43b19dfe29",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f2946db3_fd2ad880",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 709,
+      "author": {
+        "id": 1000260
+      },
+      "writtenOn": "2026-12-02T18:49:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4bc15424_108ebdca",
       "revId": "f6d7584225cad69d78aa69ad3c625b43b19dfe29",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
