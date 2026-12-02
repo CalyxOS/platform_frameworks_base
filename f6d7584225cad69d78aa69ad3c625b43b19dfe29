@@ -1,0 +1,106 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f6d374cb_975eb915",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-12-02T16:48:13Z",
+      "side": 1,
+      "message": "Some code style issues",
+      "revId": "f6d7584225cad69d78aa69ad3c625b43b19dfe29",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8bb13152_3fab8101",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 673,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-12-02T16:48:13Z",
+      "side": 1,
+      "message": "Missing space between parenthesis and bracket. The code should also follow AOSP code style which means wrapping lines at 100 characters.",
+      "revId": "f6d7584225cad69d78aa69ad3c625b43b19dfe29",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9c6b2adc_b49135f2",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 675,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-12-02T16:48:13Z",
+      "side": 1,
+      "message": "Wrap to 100 chars",
+      "revId": "f6d7584225cad69d78aa69ad3c625b43b19dfe29",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a2280dfc_dc6e8fe7",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 677,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-12-02T16:48:13Z",
+      "side": 1,
+      "message": "Missing space after //",
+      "revId": "f6d7584225cad69d78aa69ad3c625b43b19dfe29",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6f35ce88_3ba1f8e5",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 696,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-12-02T16:48:13Z",
+      "side": 1,
+      "message": "Wrap to 100 chars",
+      "revId": "f6d7584225cad69d78aa69ad3c625b43b19dfe29",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4bc15424_108ebdca",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarPolicy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 709,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-12-02T16:48:13Z",
+      "side": 1,
+      "message": "Wrap to 100 chars",
+      "revId": "f6d7584225cad69d78aa69ad3c625b43b19dfe29",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
