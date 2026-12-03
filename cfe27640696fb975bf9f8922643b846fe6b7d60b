@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "12847aa0_9a0d12d0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000235
+      },
+      "writtenOn": "2026-12-03T13:34:08Z",
+      "side": 1,
+      "message": "Just cleaned up the commit message",
+      "revId": "cfe27640696fb975bf9f8922643b846fe6b7d60b",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
