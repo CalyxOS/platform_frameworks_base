@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e037c5e0_123c41a0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-12-11T22:18:46Z",
+      "side": 1,
+      "message": "Latest patchset has code style fixes for AOSP java style",
+      "revId": "7b487613ce81c918ffea57bd6b9b8c052b3c8f1b",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
